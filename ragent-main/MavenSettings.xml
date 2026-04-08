@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings xmlns="http://maven.apache.org/SETTINGS/1.2.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.2.0 https://maven.apache.org/xsd/settings-1.2.0.xsd">
+
+    <!-- Maven本地仓库迁移配置 -->
+    <!-- 迁移说明：
+         1. 手动将 C:\Users\杨鑫\.m2 目录复制到 D:\MavenRepository
+         2. 使用此配置文件指定新的本地仓库位置
+         3. 执行命令时添加: mvn -s D:\桌面\Ragent\ragent-main\MavenSettings.xml <command>
+    -->
+    <localRepository>D:\MavenRepository</localRepository>
+
+</settings>

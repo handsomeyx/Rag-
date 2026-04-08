@@ -1,0 +1,30 @@
+﻿========== C Drive Cleanup Analysis Summary ==========
+Analysis Time: 04/08/2026 16:50:25
+C Drive Free Space Before: 1.05 GB
+
+銆怱ummary Statistics銆?
+Total Files Scanned: 1005
+Total Cleanable Size: 11.4205 GB
+Safe to Delete Size (No Backup Needed): 4.2185 GB
+Backup Recommended Size: 0 GB
+
+銆怌ategory Details銆?
+  : 103 files, 7374.89 MB
+  WindowsUpdate: 50 files, 4285.47 MB
+  AppLogs: 3 files, 30.06 MB
+  RecycleBin: 849 files, 4.21 MB
+銆怱ystem Critical Files銆?
+This script will NOT automatically delete the following system critical files:
+  - Windows system core files
+  - Program files in Program Files directory
+  - System registry related files
+  - Driver files
+
+銆怋ackup Recommendations銆?
+The following files should be backed up before deletion:
+  - Docker related data (containers, images, volumes)
+  - Application configurations and personal settings
+  - Large log files (may contain important debugging information)
+
+銆怐eletion Operations銆?
+To execute deletion, please re-run the script with -ExecuteClean parameter

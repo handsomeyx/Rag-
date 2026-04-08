@@ -1,0 +1,1184 @@
+﻿[2026-04-08 16:44:59] [INFO] ========== C Drive Cleanup Analysis Started ==========
+[2026-04-08 16:44:59] [INFO] Start Time: 04/08/2026 16:44:59
+[2026-04-08 16:44:59] [INFO] C Drive Free Space Before Cleanup: 0.99 GB
+[2026-04-08 16:44:59] [INFO] Starting comprehensive scan...
+[2026-04-08 16:45:00] [INFO] Scanning: Windows System Temp Files
+[2026-04-08 16:45:00] [INFO] Scanning: User Temp Files
+[2026-04-08 16:45:00] [INFO] Scanning: Windows Prefetch Files
+[2026-04-08 16:45:00] [INFO] Scanning: Windows Update Download Cache
+[2026-04-08 16:45:30] [INFO] ========== C Drive Cleanup Analysis Started ==========
+[2026-04-08 16:45:30] [INFO] Start Time: 04/08/2026 16:45:30
+[2026-04-08 16:45:30] [INFO] C Drive Free Space Before Cleanup: 0.99 GB
+[2026-04-08 16:45:30] [INFO] Starting comprehensive scan...
+[2026-04-08 16:45:30] [INFO] Scanning: Windows System Temp Files
+[2026-04-08 16:45:31] [INFO] Scanning: User Temp Files
+[2026-04-08 16:45:31] [INFO] Scanning: Windows Prefetch Files
+[2026-04-08 16:45:31] [INFO] Scanning: Windows Update Download Cache
+[2026-04-08 16:47:58] [INFO] Recycle Bin scan complete, found 849 files
+[2026-04-08 16:47:58] [INFO] Scanning: Browser Cache - INetCache
+[2026-04-08 16:47:58] [INFO] Scanning: Browser Cache - Cache
+[2026-04-08 16:47:58] [INFO] Scanning: System Log Files
+[2026-04-08 16:47:58] [INFO] Scanning: Application Logs
+[2026-04-08 16:49:11] [INFO] Scanning: ProgramData Logs
+[2026-04-08 16:49:19] [INFO] Scanning: Large Log Files (>100MB)
+[2026-04-08 16:50:25] [INFO] Detailed list exported to: D:\桌面\Ragent\ragent-main\CdriveCleanupReport\CleanableFilesList_20260408_165025.csv
+[2026-04-08 16:50:25] [INFO] Cleanup summary saved to: D:\桌面\Ragent\ragent-main\CdriveCleanupReport\CleanupSummary_20260408_165025.txt
+[2026-04-08 16:50:25] [INFO] ========== C Drive Cleanup Analysis Complete ==========
+[2026-04-08 16:50:25] [INFO] End Time: 04/08/2026 16:50:25
+[2026-04-08 16:50:25] [INFO] C Drive Free Space After: 1.05 GB
+[2026-04-08 16:51:49] [INFO] ========== C Drive Cleanup Analysis Started ==========
+[2026-04-08 16:51:49] [INFO] Start Time: 04/08/2026 16:51:49
+[2026-04-08 16:51:50] [INFO] C Drive Free Space Before Cleanup: 1.07 GB
+[2026-04-08 16:51:50] [INFO] Starting comprehensive scan...
+[2026-04-08 16:51:50] [INFO] Scanning: Windows System Temp Files
+[2026-04-08 16:51:50] [INFO] Scanning: User Temp Files
+[2026-04-08 16:51:50] [INFO] Scanning: Windows Prefetch Files
+[2026-04-08 16:51:50] [INFO] Scanning: Windows Update Download Cache
+[2026-04-08 16:52:53] [INFO] Recycle Bin scan complete, found 943 files
+[2026-04-08 16:52:53] [INFO] Scanning: Browser Cache - INetCache
+[2026-04-08 16:52:53] [INFO] Scanning: Browser Cache - Cache
+[2026-04-08 16:52:53] [INFO] Scanning: System Log Files
+[2026-04-08 16:52:53] [INFO] Scanning: Application Logs
+[2026-04-08 16:53:17] [INFO] Scanning: ProgramData Logs
+[2026-04-08 16:53:19] [INFO] Scanning: Large Log Files (>100MB)
+[2026-04-08 16:53:46] [INFO] Detailed list exported to: D:\桌面\Ragent\ragent-main\CdriveCleanupReport\CleanableFilesList_20260408_165346.csv
+[2026-04-08 16:53:46] [INFO] Cleanup summary saved to: D:\桌面\Ragent\ragent-main\CdriveCleanupReport\CleanupSummary_20260408_165346.txt
+[2026-04-08 16:53:46] [INFO] ========== Starting Delete Operations ==========
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\corecountryspecific_zh-cn.esd - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\corecountryspecific_zh-cn.esd: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\DesktopDeployment.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\DesktopDeployment.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~~.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Edge-WebView-FOD-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Edge-WebView-FOD-Package~31bf3856ad364e35~amd64~~.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Win4-Feature.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Win4-Feature.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Win4-WOW64-Feature.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Win4-WOW64-Feature.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Desktop-Required-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Desktop-Required-Package.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Features-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Features-Package.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Features-WOW64-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Features-WOW64-Package.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-us~.esd - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-us~.esd: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~zh-CN~.esd - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~zh-CN~.esd: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-EditionPack-Core-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-EditionPack-Core-Package.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-EditionSpecific-CoreCountrySpecific-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-EditionSpecific-CoreCountrySpecific-Package.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Basic-zh-cn-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Basic-zh-cn-Package~31bf3856ad364e35~amd64~~.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Fonts-Hans-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Fonts-Hans-Package~31bf3856ad364e35~amd64~~.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Speech-zh-cn-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Speech-zh-cn-Package~31bf3856ad364e35~amd64~~.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-cn-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-cn-Package~31bf3856ad364e35~amd64~~.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-RegulatedPackages-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-RegulatedPackages-Package.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-RegulatedPackages-WOW64-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-RegulatedPackages-WOW64-Package.ESD: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\News_4.56.242.0_x64.msix - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\News_4.56.242.0_x64.msix: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\SSU-26100.8035-x64.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\SSU-26100.8035-x64.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5043080-x64.wim - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5043080-x64.wim: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5066131-x64-NDP481.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5066131-x64-NDP481.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079271-x64.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079271-x64.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079471-x64.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079471-x64.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079473-x64.wim - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079473-x64.wim: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\WindowsUpdateBox.exe - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\WindowsUpdateBox.exe: 对路径的访问被拒绝。
+[2026-04-08 16:53:46] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Metadata\Windows11.0-KB5043080-x64.wim - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Metadata\Windows11.0-KB5043080-x64.wim: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Metadata\Windows11.0-KB5079473-x64.wim - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Metadata\Windows11.0-KB5079473-x64.wim: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft.BingNews_8wekyb3d8bbwe\News_4.56.242.0_x64.msix - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft.BingNews_8wekyb3d8bbwe\News_4.56.242.0_x64.msix: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.1742_none_2e935e0b3ad92959\f\msedge.dll - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.1742_none_2e935e0b3ad92959\f\msedge.dll: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.1742_none_2e935e0b3ad92959\f\resources.pak - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.1742_none_2e935e0b3ad92959\f\resources.pak: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.8036_none_2eddbf5f3aa19f00\n\msedge.dll - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.8036_none_2eddbf5f3aa19f00\n\msedge.dll: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.8036_none_2eddbf5f3aa19f00\n\resources.pak - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.8036_none_2eddbf5f3aa19f00\n\resources.pak: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-f..ruetype-notoserifsc_31bf3856ad364e35_10.0.26100.3624_none_9452937e89890a1f\n\notoserifsc-vf.ttf - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-f..ruetype-notoserifsc_31bf3856ad364e35_10.0.26100.3624_none_9452937e89890a1f\n\notoserifsc-vf.ttf: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-onedrive-setup_31bf3856ad364e35_10.0.26100.5074_none_c1340e9ad5f0a5d0\f\onedrivesetup.exe - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-onedrive-setup_31bf3856ad364e35_10.0.26100.5074_none_c1340e9ad5f0a5d0\f\onedrivesetup.exe: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-s..boot-firmwareupdate_31bf3856ad364e35_10.0.26100.8036_none_50b5c563b566885b\bucketconfidencedata.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-s..boot-firmwareupdate_31bf3856ad364e35_10.0.26100.8036_none_50b5c563b566885b\bucketconfidencedata.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-t..peech-he-il-onecore_31bf3856ad364e35_10.0.26100.7705_none_32501e01e0519c37\f\msttslocheil.dat - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-t..peech-he-il-onecore_31bf3856ad364e35_10.0.26100.7705_none_32501e01e0519c37\f\msttslocheil.dat: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_windows-defender-am-sigs_31bf3856ad364e35_10.0.26100.7309_none_5850ab94cba0b6ab\f\mpasbase.vdm - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_windows-defender-am-sigs_31bf3856ad364e35_10.0.26100.7309_none_5850ab94cba0b6ab\f\mpasbase.vdm: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_windows-defender-am-sigs_31bf3856ad364e35_10.0.26100.7309_none_5850ab94cba0b6ab\f\mpavbase.vdm - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_windows-defender-am-sigs_31bf3856ad364e35_10.0.26100.7309_none_5850ab94cba0b6ab\f\mpavbase.vdm: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\SetupDUCabs\Windows11.0-KB5079271-x64.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\SetupDUCabs\Windows11.0-KB5079271-x64.cab: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\SharedFileCache\921135460c95c7be849007db5151598b9ec1288f33ac444eaabc104353ac95d1 - 无法删除项 C:\Windows\SoftwareDistribution\Download\SharedFileCache\921135460c95c7be849007db5151598b9ec1288f33ac444eaabc104353ac95d1: 对路径的访问被拒绝。
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0TXGWX (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0TZJQV (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0ZTFII (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1XRVUC.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R21YYF8.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R23S7GH (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R25ZWHE.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2DPOAM.lastUpdated (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2JLAAV (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2NOA39.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2SAG5C.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R30PDPC (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R42J5B8 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4O2ZVY (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4T9B20 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4WGSCC.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R51HTYY (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5344KZ (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5G6LPU (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5NO2JT (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5PI3W8 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5RQ0OR.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5UYL30.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5V0WMU.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6CTNIA.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6OX7MY (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R70QC59 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7ETQ9H (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7GFWVH.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7IC5Q7.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7UB4Q2 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R81FYD8.tmp (0.1 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R83R416.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8EZKJX (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8UM642.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R90BI2V.lastUpdated (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9J13AO (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RA1725F.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RB1N8C5.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RB9UH8F (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBBHTCM.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBEPGM3.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBGGAE6.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBLAEGH (0.06 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBNDTUS.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBOA5G2.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBOQRRL.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBSOC5I.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC6WUYX (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC9J83N.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCBCWD1.lastUpdated (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCOUCN4 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCR07PT.16170601283351680087 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RD7PO5T.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDAVHML.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDHC2R5 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDRQXET.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE13SY9 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$REDAEM1.lastUpdated (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$REEA9JI.lastUpdated (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$REGLE2D (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF0RBYV.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF1LDHV.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF8FT57 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFE3UY4.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RG2I7JX.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RG8LTY0 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGIBSDZ.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGL9AKQ.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGMQCGE.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGRAARX.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGTLBK2.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHK1NDQ (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RI0TPV7 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RI8RNKG.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIFLLB9 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIJJ44P.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIJXD6E (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIM3B85.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIU9XY9.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIVEHDT.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIW9SUD (0.06 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJ0E6CP (0.06 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJ2MZPB.tmp (0.91 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJ5F9RN (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJ7MMEV.tmp (1 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJWCA9M.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJZ4YRH (0.06 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RK687JI.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKEVUQL (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKFYJR6 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKN2EQO.argfile (0.02 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLQ7XCJ (0.06 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMRXX9Q.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMVUGJP (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNVSS8W.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RO0E6WS.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RO4K84O.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROBK12M.tmp (0.05 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROBX6C2.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROCYLQ2.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROK9VW6.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROSR5EO.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROT4GRJ (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RP15W5H.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RP7F8SW (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPFI4GR.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPZ2IWY (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQ2ZC9B.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQ5RF50.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQEYYGW.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQJ8S18.lastUpdated (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQMNWMQ.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQQV960 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQRX9YQ.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RR3CJ4J.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RR8TZMA.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRCJH3O.psm1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRF1EIW (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRH7YFO (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRKE18N.tmp (0.25 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRM6CJ8.tmp (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSEIOD6.ps1 (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSXW9PI (0 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RT1N5S4.tmp (0.32 MB)
+[2026-04-08 16:53:47] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTA66P1.tmp (0.32 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTBEARK.lastUpdated (0 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTNE3JL.ps1 (0 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RU4W6PJ.tmp (0.25 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUAHR1U.psm1 (0 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUI50N6.psm1 (0 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUP5ZXP (0 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUQ7ISM.psm1 (0 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUTAVLO.tmp (0.01 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUW8SG7.tmp (0 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RV1YNX4.psm1 (0 MB)
+[2026-04-08 16:53:48] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RV9MCBM.psm1 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVBDXTY.12815784528363007608 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVCZ04J.psm1 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVS76OK.tmp (0.99 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVSPN0E (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWJXHH2 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWPKCKI (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWTJPEP.psm1 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXG9FWU.tmp (1 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RY4I0U8.ps1 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RY7SFYU.tmp (0.32 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RY8JL7B (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYOVMOM.tmp (0.32 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYVCWUV.psm1 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYVOJ27.tmp (0.91 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZ2G0EO (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZ99UDM.tmp (0.05 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZ9HUGM.ps1 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZFH4KX (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZJ6HRS (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R02OUQT (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R03CW3H.lst (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R03UUBT.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R03VMEW (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R04TDD2.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0649PA.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R06YIX2.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R07GJW2.st (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R083JU9.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R08MF8M.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0AXNG7 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0B4YH6.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0B6A1L.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0C5DP4.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0D0GVZ (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0DHGKJ.class (0.02 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0DULU1 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0E5AA5.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0EY7HV.yml (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0G16BU (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0JCPEN.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0L0R1U.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0LX6WA.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0M9O7X.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0MSMAW.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0NGRM9.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0NNHG4.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0P61IW (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0U47EG.st (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0UII25 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0Y2PU0.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0YF80W.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R0ZVMIQ.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R11T0H1.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R128CHI (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R12JUS3.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R195CQW.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1BV1FS (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1I679L.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1KO4VX.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1KSHGS.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1MZB83.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1R9SA6 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1RFMUN.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1ROFP9.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1TMYU5.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1UUWCN.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1VIHOR.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1W23RP (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R1WKYNE (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R20GUPB.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R20V7PB.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R220M5Y.class (0.03 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R23UBXV (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R23V9GX (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R23VC4E.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R25EWTT.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R28EM2K (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R28PCY5 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2BTFVT.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2JZCIU (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2MNOJR.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2NCE92.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2PMMVK.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2SV4HI.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2T3H9A.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2VBH2Q.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2YCW75 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R2YE29U.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R30I0EL.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R33ZQGY.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R37QHKA (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R39W7IX.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3ATZ3L.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3AVSR0.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3DUWFQ.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3E6CZE.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3EBBDN.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3EUO9P.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3FEVSQ (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3H6STX.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3K61SB.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3MG8X4 (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3N68UN.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3O7LHO.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3OBDIS.class (0.01 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3UAHEY (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3VATKN.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3VX2ZK.class (0 MB)
+[2026-04-08 16:54:30] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3WH998.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3YGAPH.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R3ZK01O.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R43WXN5.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R45M7K7.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R45SXE0.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R461HGQ.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4919MD.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R49NC68 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R49WJ89.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4CS7B0.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4E1GV1 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4E41PU.lst (0.04 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4EMB6V.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4GDN0H.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4HY2JP.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4I7DE2 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4ID72H.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4IXEQU.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4NKMCZ.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4NNVMH.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4OJ1GF.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4OY470.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4PDBOF (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4R7LT8.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4RA2XS.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4RNE7P.lst (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4RWORH.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4SCYZW.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4SIL6L (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4TYLEO (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4UDFIH.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4YFKL5.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4ZUUK9.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R503MP0.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R50DPRG.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R51W0LY (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R52V88M.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R530M7P.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R53KAHT.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R54F5FD.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R55D7LO (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R581M3I.st (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R59YZYV.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5BRKAT.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5CZSCX.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5D0A0L (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5DTZOV.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5E1U3R.st (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5EMJ1H.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5L56D2.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5ML4SK.lst (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5MPXOY.class (0.02 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5NKNVU.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5NZUO9 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5V90V3.class (0.02 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5XM27I.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R60FF3O.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R624KQI.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R62UIS3.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R658W9O.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R66R6TB.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R67BPZ6 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R67DKOR.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R681BXJ.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6D2L27.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6DK0RA.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6G1CDJ.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6MWQM9.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6P8X0O.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6PHW9G.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6Q6QD6.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6QK5TO (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6RN70P.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6TAGRN (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6TKVNG (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6U7FGI.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6UOGKG.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6V0Q1U (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6WF6FJ.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6ZDS08.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6ZS371 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R6ZXNZG.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R73TZ88.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7D0G3O.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7DA8T1.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7J63OA.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7KW88X (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7LTA13.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7M6GIH.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7MCRWT.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7Q6E00 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7T2DHR.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7TYACA (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7UZCQ4.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7W2QK8.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7XH941 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8239T9 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R84VJM6.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R857DIH.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R85D90Y.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R867H89.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8AQYEB.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8B3YQV.lua (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8C6QPA (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8CVEAO (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8FXXK7.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8JJZ0N.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8K661X.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8LHT00 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8OSGDT.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8QTZWR.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8SNRCL.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8TPIXI.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8VZCRL.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R90Y1ZH.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R91TH2A.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R922CT4 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R92HY8D.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R92KYFW (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R95GI5Y.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R95LVVF (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R96CFP3 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9BMLNL.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9BZR9C (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9E5FQV.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9EPVRF.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9FWIA4.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9G1UK5.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9HIE5A.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9IYFCY.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9JE010 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9JQ3KY.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9L5721.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9LV8ET.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9MVPLG.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9NSZIV.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9QIGK0 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9Y4EYQ.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9YBOD6.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9ZI259 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9ZYU6Q.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RA1HS1P (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RA35PF5.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RA3MRFM.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RA617XO.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RA7HKCC.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RA9YEKY.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAC97HY.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RACGFBO.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RACRCBL.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAF0RY3 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAGIS1G.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAHQ9B5 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAJAMD1.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAT1SLS (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RATJXEF.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAXQO2Q.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAYPTXJ (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RB0CPUS (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RB1EY3G.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RB3RTTZ.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RB5BPLO.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RB5VUEP.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RB9RIOL.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBD177N.md (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBD65KO.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBE5JO8.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBECSKI.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBEHEWT (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBG05E5 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBHAXF2 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBMPQ0N.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBOER8C.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBOR0K0.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBQI2ST.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBR41XS.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBTD6S2 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBUD66W.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBY04KU.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBZ4Q5X.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBZFT5Y (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC01FVH.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC13WVF.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC1D6LR.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC1ZQ9E (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC2CE6N.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC3A8I2.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC6NTA1.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC9MAQ1.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCA49OV.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCC2KIR.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCCASRM.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCCL2D7.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCFE7QY.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCGYT5H (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCH8RU0.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCM9AG2.yaml (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCNAT6B.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCO35HE.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCOKA29 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCS8ENU.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCSWJ44.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCSX9K0 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCUQTBE.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCWK0SE.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCXCDZT.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RD1KTQD.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RD2S14H (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RD3RF76 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RD3XOP4.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RD9MWPX.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDB75AM.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDBTQ0I (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDCPR01.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDGFEHN.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDI6JNP.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDJCHIJ.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDM3LI6.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDMS5J0.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDWBKIY.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE0TM88.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE1Q0E9 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE1YPWG (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE2J2X6.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE2QP13 (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE369D1.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE4UEDD.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE5Q383.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE72QBX.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REANNRJ.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RECR49F.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REHW3NW.lua (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REIIO2U.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REIU59J.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REJ69NT.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REKUD7M.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REL95KO.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RELIVPF.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REMLRYZ.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REPKJ2M (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REQTCFS.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RETKTPP.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REU7ZAL.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REV27YG (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REWPQNU.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REXGM4I (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$REXQELE.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF0EPHV.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF16G0S.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF1K8BK.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF25ZKV.st (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF26MP7.class (0.01 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF2JZAI.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF2S78H.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF6KG6Z (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF6L7XI (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF8F2H8.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RF8OKBR.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFC66UJ.class (0 MB)
+[2026-04-08 16:54:31] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFD0I3S.md (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFD7O7U.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFFV6UF.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFFXEE4.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFFY58H.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFH1G11.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFH924I.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFHMCOB.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFIRVYI.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFJ3N08.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFJJZX5 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFMC5K9.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFQEFWY.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFUQB1U.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFWQOR7 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFYKMDF.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RG01MFC.class (0.02 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RG14NRH.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RG15099.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RG1CD2U.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RG3A1X8.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RG3OLCB.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RG43W1N.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGDP556.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGF9MHC.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGG414Y (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGN6VFS.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGO7M30.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGPRE4H.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGQU44M.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGTGH5O.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGTP067.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGV1I9P (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGVKQJ0.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RH0NK43.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RH21V54.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RH2PDBX.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHA4DY5 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHGK2M1.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHGKWCY.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHHB3EO.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHHTSK2 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHJDMIX.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHLLU5E.class (0.05 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHLVDGK.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHME2LE.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHMI3PE.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHQINVK (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHR3CN5.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHR6AZM.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHT7ASV.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHU5SYI.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHV4E4C (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHWFMRK.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHWIB1S.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RI6SC8D (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RI8NRJE (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIAO7JX (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIBUNQJ.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIEQYWJ (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIK14Z3 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIK9H9K.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIL6CNK.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIM7R84.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIPS3QN.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIRON6L.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIUYREL.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIWJPZC (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIWOB50.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIXZE34.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJ5CEGP.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJ5D9Z8.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJAAO7M.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJD142D.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJJF51V (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJK9UIA (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJLLPIY.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJM5FF6.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJMEJ8K (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJNFQO8.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJNUDTI.lst (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJOT425.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJR7ADZ.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJSSRCZ.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJUC1Y3.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJVRUA4.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJVX9BY.class (0.04 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJWOJMC (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJZ7P7R.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RK3NOXI (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RK4BUGD.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RK5LA4U.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RK7MLY5 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RK8NQIU.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RK8U49V.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RK96DMM.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RK98STY.class (0.02 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RK9ZN75.st (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKC7RUC (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKCGD2N.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKDM30A.class (0.02 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKFMF4A.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKJ3U41.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKJG64O.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKJUS48.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKM6UGY.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKNOL91.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKPUB0I (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKRDN2Q.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKRT6TG.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKSAN61 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKSJS5A (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKSMZES.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKTMPB6.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKUAIUZ.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RL0MD50.md (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RL1KLQS.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RL1NLRD.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RL1PSVZ.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RL2HEG5.md (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RL5RKB3.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RL80FKF.class (0.02 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RL89JTQ.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RL9SU0J.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLC8RCL.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLEOM7N.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLEUH57.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLGEOOH.st (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLHFH3B.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLIO4AA.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLIVIVG.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLJLDWB (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLK16PZ.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLNFYSM.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLO0EUH.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLUYG7T.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLVXJR2.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLYDOJZ.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLZPF5T.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLZZ226.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RM05A5M.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RM0GHZ8.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RM1E9TX.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RM1NV31.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RM69W8L.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RM6H0TX.class (0.02 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RM8SHE6.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMAQJ6X.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMAUWWO.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMFK2O8.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMGP5XN.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMPPOC4.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMQDT4O.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMT61DJ.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMVUMIN.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMY2MU6.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMZPCK0.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RN12JGV.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RN66RCR.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RN6SNUX (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNDTL87 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNF74NQ.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNHE5FN.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNLH45T.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNLTVFX.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNQIN12 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNQPJYA.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNS9CU8.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNW3F9V.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNX0I8U (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNXBE5M.md (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNY01O7 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNY0YYO.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNZ3U74.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RO0BFHL.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RO27QZ3.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RO2XP1L.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RO4725P.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RO9N4LL.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROA4ULC (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROB22PP (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROB2P5S.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROBD1HP.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROE30M0.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROEWVKC.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROF2CII.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROHXLH9.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROJLVS8.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROK01YI (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROL6BY0.md (0.03 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROOFCK7.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROPOL3V.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROQRK3C.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROQT5FU.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RORGA6J (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROTZ4JZ.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROVO5KO.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROW9ANX.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROXQSDW.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$ROXR4JN (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RP1PNZB.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RP25LYV.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RP2OWUG.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RP764M5 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RP76RUY.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RP8NPCG.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPA89LZ.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPBW29V.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPD28D5.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPGX4X2 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPHDQ8V (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPIU095.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPJ4PES.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPLLFVF.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPQVCCD.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPREH48 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPU7ZEU (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPUWWBR.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPXGC1X (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPZYO0A.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQ0H8G4.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQ0Q71S.st (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQ0Y1TR.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQ1ZP9C (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQ2ZA2W.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQ60KMW.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQ9ETQB.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQBZ2IO.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQC4NFK (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQCT9ZX.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQD9Q76.class (0.02 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQGXHH1 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQLHTGY.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQNJFC8.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQNR7XX.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQP57UA.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQPD52V (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQSSJ9T.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQTJJSD.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQTR34M.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQTWJQC.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQVEGND (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQVQ9NX.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQWDNAG.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQWM0O6.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RR0ZMMX (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RR1SKLM (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RR6741H.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RR6AGZ7.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RR6CDOX.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRCOPQD.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRD60UN.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRD6Z1H.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRFLZTA.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRGLDI1.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRGXAD9 (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRJ7LPA.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRK66CT.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRKYN83.class (0.01 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRNQV06.class (0 MB)
+[2026-04-08 16:54:32] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRQKLLI (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRT8JO2 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRUQF81.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRVE9R9 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RRXZKQV.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RS0BU5L.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RS2SYF1.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RS59JYD.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RS7S4G3 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RS8CVX8.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RS8P5Z0 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSAFJEB.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSBKC3K.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSCZ3UO (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSDX1Q5.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSEFFHR.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSEIZ7H.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSG6AU3.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSIUZMI.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSLHMPQ.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSLSYQV.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RST9MGN.st (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSU6XBH (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSUZMEP.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSVP2A8 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSWYVDB (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSXSNT1.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RT2M6H1.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RT59Y9Q.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RT92W46.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTARD1N.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTBNM8W.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTEYG1Q.class (0.02 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTFPAFW.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTGORXS (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTK3FAD.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTNPTB1.class (0.03 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTOAXS0.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTOM8LF.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTP48ZS.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTP9NW3.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTPSS7N.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTQTXOU.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTRNSO1 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTURCZF.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTXTFK1.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RTZYQQH.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RU229L5.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RU5UVEW.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RU8S9D6.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RU9LCR6.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUCECYV.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUDTEJJ.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUF4C0K.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUFOE3C.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUFUV5G.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUGH0J2.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUHNH6H.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUIUVAY.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUM8IOY.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUMX6E8.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUO1979 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUQPF8J (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUSKIIY.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUUDPB5.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RUZIBUK.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RV3O6JX (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RV3T2Q2.st (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RV5BOAA.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RV6JVAJ.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RV6R4SV.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RV74I6L (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RV7VPO3.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVAGW6X (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVAU7LF (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVEK2WN.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVEUZGV.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVF0MMO.class (0.02 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVGGU6O.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVHMMIJ.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVK8XKF (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVMXEAF.st (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVNRQMF.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVRZ62S.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVTB8XM.lst (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVUQKZ1.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVV5SS7.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVWQDB0.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVXW12K (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVXZJ38.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RVYRN1Z (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RW0LXNG.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RW1WYRC (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RW3W8SU (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RW7IPCG.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RW7NRCB.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWCICKS (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWEDXE4 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWGNK93.class (0.02 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWHSWEO.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWIWSLY.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWN183P.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWNW0ZK.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWRHVHA.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWUER0S.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWUMHDJ.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWVRZUU.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWW7J6H.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWWWY0X.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWX9MTA.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWY0KX0 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWYKW56.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWZOYWL.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RX1GH64 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RX48V0U.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RX4J5WW.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RX66Z7L.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RX76IEV.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RX7DUV6 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXDU0T7.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXE7YV4.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXE99YI.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXF2MT1.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXHC558.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXJ93R9.md (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXMGYNW.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXO6BXP.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXOI1UF.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXPOGHZ.md (0.02 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXQ1EUW.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXQJYER (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXQVCHL.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXQVRN5.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXRN0PV.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXU2K1Y.md (0.02 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXUEHXJ.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXX4IE9.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXY1EIY.class (0.02 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXYUXW7.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RY0XGVE.lst (0.03 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RY3TU0O (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RY4NTDN.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RY5BXCA.class (0.03 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RY5EL86.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYH6LXR (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYI41SI.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYMGWRS.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYPUOGA.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYPUPM5.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYSA6FW.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYSD1P8 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYSFDX0 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYT5SJ6.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYURP8Q (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYVI931.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYWE56T (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZ0MG82.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZ1CC9T (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZ1K7NL.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZ1YYSG (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZ2WL70.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZ89FD0.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZ8O8MK (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZA77W3 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZB9AZ9.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZBGYMX.lst (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZD7N1P.class (0.01 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZE6C7F (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZEGCRD (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZEMW94.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZFJLA3 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZHSXWL.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZOBA56 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZQ514T.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZRD3K8.class (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZRZ5YW (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZW6LE3 (0 MB)
+[2026-04-08 16:54:33] [INFO] Deleted: D:\$RECYCLE.BIN\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZYPEGG.class (0.01 MB)
+[2026-04-08 16:54:33] [ERROR] Delete failed: C:\ProgramData\Sangfor\EAIO3_LOG\eaio_agent_sys\20251018-191656.log - 无法删除项 C:\ProgramData\Sangfor\EAIO3_LOG\eaio_agent_sys\20251018-191656.log: 对路径的访问被拒绝。
+[2026-04-08 16:54:33] [ERROR] Delete failed: C:\ProgramData\Sangfor\EAIO3_LOG\eaio_agent_sys\20251208-223826.log - 无法删除项 C:\ProgramData\Sangfor\EAIO3_LOG\eaio_agent_sys\20251208-223826.log: 对路径的访问被拒绝。
+[2026-04-08 16:54:33] [ERROR] Delete failed: C:\ProgramData\Sangfor\EAIO3_LOG\eaio_watchdog\20250407-191019.log - 无法删除项 C:\ProgramData\Sangfor\EAIO3_LOG\eaio_watchdog\20250407-191019.log: 对路径的访问被拒绝。
+[2026-04-08 16:54:33] [INFO] Delete complete - Success: 943, Failed: 50, Freed: 0.0097 GB
+[2026-04-08 16:54:33] [INFO] ========== C Drive Cleanup Analysis Complete ==========
+[2026-04-08 16:54:33] [INFO] End Time: 04/08/2026 16:54:33
+[2026-04-08 16:54:33] [INFO] C Drive Free Space After: 1.06 GB
+[2026-04-08 16:55:19] [INFO] ========== C Drive Cleanup Analysis Started ==========
+[2026-04-08 16:55:19] [INFO] Start Time: 04/08/2026 16:55:19
+[2026-04-08 16:55:20] [INFO] C Drive Free Space Before Cleanup: 1.06 GB
+[2026-04-08 16:55:20] [INFO] Starting comprehensive scan...
+[2026-04-08 16:55:20] [INFO] Scanning: Windows System Temp Files
+[2026-04-08 16:55:20] [INFO] Scanning: User Temp Files
+[2026-04-08 16:55:20] [INFO] Scanning: Windows Prefetch Files
+[2026-04-08 16:55:20] [INFO] Scanning: Windows Update Download Cache
+[2026-04-08 16:56:45] [INFO] Recycle Bin scan complete, found 69 files
+[2026-04-08 16:56:45] [INFO] Scanning: Browser Cache - INetCache
+[2026-04-08 16:56:45] [INFO] Scanning: Browser Cache - Cache
+[2026-04-08 16:56:45] [INFO] Scanning: System Log Files
+[2026-04-08 16:56:45] [INFO] Scanning: Application Logs
+[2026-04-08 16:57:52] [INFO] Scanning: ProgramData Logs
+[2026-04-08 16:57:58] [INFO] Scanning: Large Log Files (>100MB)
+[2026-04-08 16:58:50] [INFO] Detailed list exported to: D:\桌面\Ragent\ragent-main\CdriveCleanupReport\CleanableFilesList_20260408_165850.csv
+[2026-04-08 16:58:50] [INFO] Cleanup summary saved to: D:\桌面\Ragent\ragent-main\CdriveCleanupReport\CleanupSummary_20260408_165850.txt
+[2026-04-08 16:58:50] [INFO] ========== Starting Delete Operations ==========
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\corecountryspecific_zh-cn.esd - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\corecountryspecific_zh-cn.esd: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\corecountryspecific_zh-cn.esd”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\DesktopDeployment.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\DesktopDeployment.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\DesktopDeployment.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~~.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package~31bf3856ad364e35~amd64~~.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Edge-WebView-FOD-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Edge-WebView-FOD-Package~31bf3856ad364e35~amd64~~.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Edge-WebView-FOD-Package~31bf3856ad364e35~amd64~~.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Win4-Feature.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Win4-Feature.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Win4-Feature.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Win4-WOW64-Feature.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Win4-WOW64-Feature.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Win4-WOW64-Feature.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Desktop-Required-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Desktop-Required-Package.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Desktop-Required-Package.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Features-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Features-Package.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Features-Package.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Features-WOW64-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Features-WOW64-Package.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-Features-WOW64-Package.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-us~.esd - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-us~.esd: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~en-us~.esd”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~zh-CN~.esd - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~zh-CN~.esd: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~zh-CN~.esd”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-EditionPack-Core-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-EditionPack-Core-Package.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-EditionPack-Core-Package.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-EditionSpecific-CoreCountrySpecific-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-EditionSpecific-CoreCountrySpecific-Package.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-EditionSpecific-CoreCountrySpecific-Package.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Basic-en-us-Package~31bf3856ad364e35~amd64~~.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Basic-zh-cn-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Basic-zh-cn-Package~31bf3856ad364e35~amd64~~.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Basic-zh-cn-Package~31bf3856ad364e35~amd64~~.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Fonts-Hans-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Fonts-Hans-Package~31bf3856ad364e35~amd64~~.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Fonts-Hans-Package~31bf3856ad364e35~amd64~~.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Speech-zh-cn-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Speech-zh-cn-Package~31bf3856ad364e35~amd64~~.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-Speech-zh-cn-Package~31bf3856ad364e35~amd64~~.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-cn-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-cn-Package~31bf3856ad364e35~amd64~~.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-cn-Package~31bf3856ad364e35~amd64~~.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-RegulatedPackages-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-RegulatedPackages-Package.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-RegulatedPackages-Package.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-RegulatedPackages-WOW64-Package.ESD - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-RegulatedPackages-WOW64-Package.ESD: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft-Windows-RegulatedPackages-WOW64-Package.ESD”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\News_4.56.242.0_x64.msix - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\News_4.56.242.0_x64.msix: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\News_4.56.242.0_x64.msix”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\SSU-26100.8035-x64.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\SSU-26100.8035-x64.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\SSU-26100.8035-x64.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5043080-x64.wim - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5043080-x64.wim: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5043080-x64.wim”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5066131-x64-NDP481.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5066131-x64-NDP481.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5066131-x64-NDP481.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079271-x64.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079271-x64.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079271-x64.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079471-x64.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079471-x64.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079471-x64.cab”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079473-x64.wim - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079473-x64.wim: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Windows11.0-KB5079473-x64.wim”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\WindowsUpdateBox.exe - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\WindowsUpdateBox.exe: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\WindowsUpdateBox.exe”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Metadata\Windows11.0-KB5043080-x64.wim - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Metadata\Windows11.0-KB5043080-x64.wim: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Metadata\Windows11.0-KB5043080-x64.wim”的访问被拒绝。
+[2026-04-08 16:58:50] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Metadata\Windows11.0-KB5079473-x64.wim - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Metadata\Windows11.0-KB5079473-x64.wim: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Metadata\Windows11.0-KB5079473-x64.wim”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft.BingNews_8wekyb3d8bbwe\News_4.56.242.0_x64.msix - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft.BingNews_8wekyb3d8bbwe\News_4.56.242.0_x64.msix: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Microsoft.BingNews_8wekyb3d8bbwe\News_4.56.242.0_x64.msix”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.1742_none_2e935e0b3ad92959\f\msedge.dll - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.1742_none_2e935e0b3ad92959\f\msedge.dll: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.1742_none_2e935e0b3ad92959\f\msedge.dll”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.1742_none_2e935e0b3ad92959\f\resources.pak - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.1742_none_2e935e0b3ad92959\f\resources.pak: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.1742_none_2e935e0b3ad92959\f\resources.pak”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.8036_none_2eddbf5f3aa19f00\n\msedge.dll - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.8036_none_2eddbf5f3aa19f00\n\msedge.dll: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.8036_none_2eddbf5f3aa19f00\n\msedge.dll”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.8036_none_2eddbf5f3aa19f00\n\resources.pak - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.8036_none_2eddbf5f3aa19f00\n\resources.pak: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-edge-webview_31bf3856ad364e35_10.0.26100.8036_none_2eddbf5f3aa19f00\n\resources.pak”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-f..ruetype-notoserifsc_31bf3856ad364e35_10.0.26100.3624_none_9452937e89890a1f\n\notoserifsc-vf.ttf - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-f..ruetype-notoserifsc_31bf3856ad364e35_10.0.26100.3624_none_9452937e89890a1f\n\notoserifsc-vf.ttf: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-f..ruetype-notoserifsc_31bf3856ad364e35_10.0.26100.3624_none_9452937e89890a1f\n\notoserifsc-vf.ttf”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-onedrive-setup_31bf3856ad364e35_10.0.26100.5074_none_c1340e9ad5f0a5d0\f\onedrivesetup.exe - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-onedrive-setup_31bf3856ad364e35_10.0.26100.5074_none_c1340e9ad5f0a5d0\f\onedrivesetup.exe: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-onedrive-setup_31bf3856ad364e35_10.0.26100.5074_none_c1340e9ad5f0a5d0\f\onedrivesetup.exe”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-s..boot-firmwareupdate_31bf3856ad364e35_10.0.26100.8036_none_50b5c563b566885b\bucketconfidencedata.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-s..boot-firmwareupdate_31bf3856ad364e35_10.0.26100.8036_none_50b5c563b566885b\bucketconfidencedata.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-s..boot-firmwareupdate_31bf3856ad364e35_10.0.26100.8036_none_50b5c563b566885b\bucketconfidencedata.cab”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-t..peech-he-il-onecore_31bf3856ad364e35_10.0.26100.7705_none_32501e01e0519c37\f\msttslocheil.dat - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-t..peech-he-il-onecore_31bf3856ad364e35_10.0.26100.7705_none_32501e01e0519c37\f\msttslocheil.dat: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_microsoft-windows-t..peech-he-il-onecore_31bf3856ad364e35_10.0.26100.7705_none_32501e01e0519c37\f\msttslocheil.dat”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_windows-defender-am-sigs_31bf3856ad364e35_10.0.26100.7309_none_5850ab94cba0b6ab\f\mpasbase.vdm - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_windows-defender-am-sigs_31bf3856ad364e35_10.0.26100.7309_none_5850ab94cba0b6ab\f\mpasbase.vdm: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_windows-defender-am-sigs_31bf3856ad364e35_10.0.26100.7309_none_5850ab94cba0b6ab\f\mpasbase.vdm”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_windows-defender-am-sigs_31bf3856ad364e35_10.0.26100.7309_none_5850ab94cba0b6ab\f\mpavbase.vdm - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_windows-defender-am-sigs_31bf3856ad364e35_10.0.26100.7309_none_5850ab94cba0b6ab\f\mpavbase.vdm: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\Package_for_RollupFix~~amd64~~26100.8037.1.19\amd64_windows-defender-am-sigs_31bf3856ad364e35_10.0.26100.7309_none_5850ab94cba0b6ab\f\mpavbase.vdm”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\SetupDUCabs\Windows11.0-KB5079271-x64.cab - 无法删除项 C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\SetupDUCabs\Windows11.0-KB5079271-x64.cab: 对路径“C:\Windows\SoftwareDistribution\Download\1ab7424307fc9580810ef52f6d12e6c5\SetupDUCabs\Windows11.0-KB5079271-x64.cab”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\Windows\SoftwareDistribution\Download\SharedFileCache\921135460c95c7be849007db5151598b9ec1288f33ac444eaabc104353ac95d1 - 无法删除项 C:\Windows\SoftwareDistribution\Download\SharedFileCache\921135460c95c7be849007db5151598b9ec1288f33ac444eaabc104353ac95d1: 对路径“C:\Windows\SoftwareDistribution\Download\SharedFileCache\921135460c95c7be849007db5151598b9ec1288f33ac444eaabc104353ac95d1”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R29ZCWE - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R29ZCWE: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R29ZCWE”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R31GKHM - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R31GKHM: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R31GKHM”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4CQSVV.ps1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4CQSVV.ps1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4CQSVV.ps1”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4JXZ1D.psm1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4JXZ1D.psm1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R4JXZ1D.psm1”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5JXSW2.psm1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5JXSW2.psm1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5JXSW2.psm1”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5WRMJ7 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5WRMJ7: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R5WRMJ7”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7NMAYW - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7NMAYW: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7NMAYW”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7PGMXQ - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7PGMXQ: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7PGMXQ”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7WAWCI - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7WAWCI: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R7WAWCI”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8AE84X - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8AE84X: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R8AE84X”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R916FHI.argfile - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R916FHI.argfile: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R916FHI.argfile”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9CND7B - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9CND7B: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$R9CND7B”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAH0178 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAH0178: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RAH0178”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBLQZLN - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBLQZLN: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RBLQZLN”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC3MZM3 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC3MZM3: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC3MZM3”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC6AZKN - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC6AZKN: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RC6AZKN”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCMR64F - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCMR64F: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCMR64F”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCQO4X1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCQO4X1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCQO4X1”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCWP1F3 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCWP1F3: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RCWP1F3”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDASJ5V - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDASJ5V: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDASJ5V”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDC60BK - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDC60BK: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDC60BK”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDJC8Y0 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDJC8Y0: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RDJC8Y0”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE7NUYM - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE7NUYM: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RE7NUYM”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$REOV6LU.ps1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$REOV6LU.ps1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$REOV6LU.ps1”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RETHRC9 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RETHRC9: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RETHRC9”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$REYSXFL - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$REYSXFL: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$REYSXFL”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFGBBW8.15472860136985237482 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFGBBW8.15472860136985237482: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFGBBW8.15472860136985237482”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFHXPVK - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFHXPVK: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RFHXPVK”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGNR2UR - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGNR2UR: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGNR2UR”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGZ40AI - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGZ40AI: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RGZ40AI”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHCNAOO - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHCNAOO: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHCNAOO”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHLVC97 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHLVC97: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RHLVC97”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RII2JSP - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RII2JSP: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RII2JSP”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIU9MY9 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIU9MY9: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RIU9MY9”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJ0I5FA - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJ0I5FA: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJ0I5FA”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJQRLU0 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJQRLU0: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RJQRLU0”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKATY8S - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKATY8S: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKATY8S”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKICWAL - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKICWAL: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKICWAL”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKNXN9W - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKNXN9W: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKNXN9W”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKR9QCN - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKR9QCN: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RKR9QCN”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLI26GZ.ps1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLI26GZ.ps1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLI26GZ.ps1”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLLMSHA - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLLMSHA: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLLMSHA”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLY4PR0 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLY4PR0: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RLY4PR0”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RM51Q58 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RM51Q58: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RM51Q58”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMD7EQ7.psm1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMD7EQ7.psm1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMD7EQ7.psm1”的访问被拒绝。
+[2026-04-08 16:58:51] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMIEQ2R.psm1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMIEQ2R.psm1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMIEQ2R.psm1”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMRYM18.310669115576354948 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMRYM18.310669115576354948\work\Tomcat\localhost\api#ragent: 对路径“api#ragent”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMVJ00W - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMVJ00W: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RMVJ00W”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RN3MAOM - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RN3MAOM: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RN3MAOM”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RN9BP2I - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RN9BP2I: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RN9BP2I”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNBHYHI.ps1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNBHYHI.ps1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNBHYHI.ps1”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNJOGSN - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNJOGSN: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RNJOGSN”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPBUCOO.psm1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPBUCOO.psm1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPBUCOO.psm1”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPDP8HE - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPDP8HE: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPDP8HE”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPOJ6YU - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPOJ6YU: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RPOJ6YU”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQGDNDH - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQGDNDH: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQGDNDH”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQK0EUG - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQK0EUG: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQK0EUG”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQMNPWR - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQMNPWR: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RQMNPWR”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RR8WP1A - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RR8WP1A: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RR8WP1A”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSMQ1FP - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSMQ1FP: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RSMQ1FP”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWL8T7J - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWL8T7J: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWL8T7J”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWNJW0V - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWNJW0V: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWNJW0V”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWPQB4U.ps1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWPQB4U.ps1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RWPQB4U.ps1”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RX17XB5.psm1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RX17XB5.psm1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RX17XB5.psm1”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXTN6JF - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXTN6JF: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RXTN6JF”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYCG6KX - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYCG6KX: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYCG6KX”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYJC3YB - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYJC3YB: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYJC3YB”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYY8JFG.ps1 - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYY8JFG.ps1: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RYY8JFG.ps1”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZXYF8I - 无法删除项 C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZXYF8I: 对路径“C:\$Recycle.Bin\S-1-5-21-3723406776-3420345238-2676599437-1001\$RZXYF8I”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\ProgramData\Sangfor\EAIO3_LOG\eaio_agent_sys\20251018-191656.log - 无法删除项 C:\ProgramData\Sangfor\EAIO3_LOG\eaio_agent_sys\20251018-191656.log: 对路径“C:\ProgramData\Sangfor\EAIO3_LOG\eaio_agent_sys\20251018-191656.log”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\ProgramData\Sangfor\EAIO3_LOG\eaio_agent_sys\20251208-223826.log - 无法删除项 C:\ProgramData\Sangfor\EAIO3_LOG\eaio_agent_sys\20251208-223826.log: 对路径“C:\ProgramData\Sangfor\EAIO3_LOG\eaio_agent_sys\20251208-223826.log”的访问被拒绝。
+[2026-04-08 16:59:17] [ERROR] Delete failed: C:\ProgramData\Sangfor\EAIO3_LOG\eaio_watchdog\20250407-191019.log - 无法删除项 C:\ProgramData\Sangfor\EAIO3_LOG\eaio_watchdog\20250407-191019.log: 对路径“C:\ProgramData\Sangfor\EAIO3_LOG\eaio_watchdog\20250407-191019.log”的访问被拒绝。
+[2026-04-08 16:59:17] [INFO] Delete complete - Success: 0, Failed: 119, Freed: 0 GB
+[2026-04-08 16:59:18] [INFO] ========== C Drive Cleanup Analysis Complete ==========
+[2026-04-08 16:59:18] [INFO] End Time: 04/08/2026 16:59:18
+[2026-04-08 16:59:18] [INFO] C Drive Free Space After: 1.06 GB
